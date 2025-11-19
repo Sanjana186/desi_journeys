@@ -10,6 +10,8 @@ app.use(express.json());
 
 // POST route to handle contact form
 app.post("/api/contact", (req, res) => {
+  console.log("Received contact data:", req.body);
+
   const { name, email, city, message } = req.body;
 
   if (!name || !email || !city || !message) {
