@@ -13,20 +13,37 @@ if (themeToggle) {
     });
 }
 const contactForm = document.getElementById("contactForm");
-if (contactForm) {
-    contactForm.addEventListener("submit", (e) => {
-        e.preventDefault();
-        const name = document.getElementById("name").value.trim();
-        const email = document.getElementById("email").value.trim();
-        const message = document.getElementById("message").value.trim();
+if (contactForm){
+    contactForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
 
-        if (!name || !email || !message) {
-            document.getElementById("formMessage").textContent = "Please fill all fields.";
-            return;
+    if (!name || !email || !message) {
+        document.getElementById("formMessage").textContent = "Please fill all fields.";
+        return;
+    }
+
+    const API_URL = "https://desi-journeys.onrender.com/api/contact";
+
+    try {
+        const res = await fetch(API_URL, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ name, email, message }),
+        });
+
+        if (res.ok) {
+            document.getElementById("formMessage").textContent = "Message sent successfully!";
+            contactForm.reset();
+        } else {
+            document.getElementById("formMessage").textContent = "Failed to send message. Please try again.";
         }
+    } catch (err) {
+        document.getElementById("formMessage").textContent = "Error connecting to server.";
+    }
+});
 
-        localStorage.setItem("contactData", JSON.stringify({ name, email, message }));
-        document.getElementById("formMessage").textContent = "Message sent successfully!";
-        contactForm.reset();
-    });
 }
