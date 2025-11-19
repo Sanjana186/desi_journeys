@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Travel Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rouge+Script&family=Open+Sans:wght@400;600&display=swap');
+
+        /* Make page fill the screen so footer stays at bottom */
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            font-family: 'Open Sans', sans-serif;
+            background-color: antiquewhite;
+            color: #3e2f28;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #8B3A23;
+            color: white;
+            padding: 15px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+
+        header h1 {
+            font-family: 'Rouge Script', cursive;
+            font-size: 2.5rem;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: background 0.3s ease;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background-color: #a2614f;
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            color: white;
+        }
+
+        /* Main content takes available space so footer stays at bottom */
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 40px 20px;
+        }
+
+        .content {
+            max-width: 900px;
+            background-color: rgba(255, 250, 240, 0.9);
+            padding: 25px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #8B3A23;
+            font-size: 2rem;
+        }
+
+        h3 {
+            margin-top: 20px;
+            color: #a2614f;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        footer {
+            background-color: #5a2e1b;
+            color: antiquewhite;
+            text-align: center;
+            padding: 20px 10px;
+            font-size: 0.95rem;
+        }
+
+        footer a {
+            color: #ffdab9;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Desi Journeys</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="tips.html">Travel Tips</a>
+            <a href="contact.html">Contact</a>
+            <button id="themeToggle">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="content">
+            <h2>About Us</h2>
+            <h3>About Desi Journeys</h3>
+            <p>
+                At Desi Journeys, we believe that travel is not just about visiting places — it’s about feeling the rhythm of the land, tasting its flavors, hearing its stories, and carrying a part of it back with you.
+            </p>
+            <p>
+                India is not just a country — it’s a million journeys woven together. From the snow-laden valleys of Kashmir to the golden sands of Rajasthan, from the bustling streets of Delhi to the serene backwaters of Kerala, every corner has a tale waiting to be told.
+            </p>
+
+            <h3>Our Vision</h3>
+            <p>To make India’s beauty and diversity accessible to everyone — whether you’re a first-time traveler or a seasoned explorer — while promoting authentic, responsible, and unforgettable travel experiences.</p>
+
+            <h3>What We Do</h3>
+            <p>Curated Destination Guides – Explore the best spots, hidden treasures, and cultural highlights.</p>
+            <p>Travel Stories & Tips – Real insights from travelers, for travelers.</p>
+            <p>Festivals & Culture – Discover India’s vibrant traditions, arts, and celebrations.</p>
+            <p>Food Trails – Experience India through its diverse cuisine.</p>
+
+            <h3>Why Choose Desi Journeys?</h3>
+            <p>Because we travel like locals. We don’t just show you the famous landmarks — we take you into the heart of India, where chai is served in clay cups, where sunsets are best seen from a village rooftop, and where the most memorable moments aren’t always on a tourist map.</p>
+
+            <h3>Join Us on the Road</h3>
+            <p>Whether you dream of a Himalayan trek, a desert safari, a heritage walk, or simply sipping coconut water by the beach, Desi Journeys is your travel companion. Let’s discover Incredible India — one journey at a time.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Desi Journeys | All Rights Reserved</p>
+        <p>
+            <a href="#">Privacy Policy</a> | 
+            <a href="#">Terms of Service</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

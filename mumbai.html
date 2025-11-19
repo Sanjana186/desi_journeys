@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mumbai</title>
+    <link rel="stylesheet" href="style.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Rouge+Script&display=swap');
+.grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+        .grid-item {
+            background-color: #f0f0f0;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .grid-item img {
+            width: 100%;
+            height: 300px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        /* * {
+            box-sizing: border-box;
+            background-color: antiquewhite;
+    } */
+    .grid-item img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+h2, p, ul {
+    max-width: 900px;
+    margin: 20px auto;
+    line-height: 1.6;
+}
+body{
+    background-color: antiquewhite;
+}
+ header {
+            background-color: #8B3A23
+;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-family: 'Rouge Script', cursive;
+            font-size: 2.2rem;
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background-color: #a2614f;
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            color: white;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 20px;
+            color:#a2614f;
+        }
+        footer {
+    background-color: #8B4513; /* Saddle Brown */
+    color: antiquewhite;
+    text-align: center;
+    padding: 15px 10px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #FF7F50; /* Coral */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+<body>
+    <header>
+        <h1>Desi Journeys</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="tips.html">Travel Tips</a>
+            <a href="contact.html">Contact</a>
+            <button id="themeToggle">🌙</button>
+        </nav>
+    </header>
+    <div class="container">
+        <h1>Welcome to Mumbai</h1>
+        <div class="grid-container">
+            <div class="grid-item">
+                <a href="bom1.jpeg" target="_blank">
+                <img src="bom1.jpeg" alt="Mumbai Image 1">              
+                </a>
+            </div>
+            <div class="grid-item">
+                <a href="bom2.jpeg" target="_blank">
+                <img src="bom2.jpeg" alt="Mumbai Image 2">
+                </a>    
+            </div>
+            <div class="grid-item">
+                <a href="bom3.jpeg" target="_blank">
+                <img src="bom3.jpeg" alt="Mumbai Image 3">
+                </a>
+                </div>
+            <div class="grid-item">
+                <a href="bom4.jpeg" target="_blank">
+                <img src="bom4.jpeg" alt="Mumbai Image 4">
+                </a>
+            </div>  
+            <div class="grid-item">
+                <a href="bom5.jpeg" target="_blank">
+                <img src="bom5.jpeg" alt="Mumbai Image 5">
+                </a>
+                </div>
+            <div class="grid-item">
+                <a href="bom6.jpeg" target="_blank">
+                <img src="bom6.jpeg" alt="Mumbai Image 6">
+                </a>
+                </div>  
+        </div>
+    </div>
+    <h2>About Mumbai</h2>
+    <p>Mumbai, the bustling financial capital of India, sprawls across 603 square kilometres along the Arabian Sea in Maharashtra. Marathi is the official language, though Hindi and English are widely spoken. Famous for its energetic pace, Mumbai is home to Bollywood, colonial-era architecture like the Gateway of India, and the vibrant Marine Drive promenade. Visitors can explore markets such as Colaba Causeway, take in sunsets at Juhu Beach, or experience the city’s diverse food culture, from vada pav stalls to fine dining.
+</p>
+    <h2>Top Attractions in Mumbai</h2>
+    <ul>
+        <li>Gateway of India: An iconic archway built in 1924, overlooking the Arabian Sea and a popular starting point for exploring the city.</li>
+        <li>Marine Drive: A scenic boulevard along the coast, perfect for evening strolls and enjoying the sea breeze.</li>
+        <li>Chhatrapati Shivaji Maharaj Terminus: A UNESCO World Heritage Site, this historic railway station is a masterpiece of Victorian Gothic architecture.</li>
+        <li>Elephanta Caves: Located on Elephanta Island, these ancient rock-cut temples are dedicated to Lord Shiva and date back to the 5th century.</li>
+        <li>Haji Ali Dargah: A mosque and tomb situated on an islet off the coast, accessible by a causeway during low tide.</li>
+        <li>Chhatrapati Shivaji Maharaj Vastu Sangrahalaya: Formerly known as the Prince of Wales Museum, it houses a vast collection of art and artifacts.</li>
+    </ul>
+    <p><a href="https://www.google.com/maps/place/Mumbai" target="_blank">View on Google Maps</a></p>   
+    <footer>
+    <p>&copy; 2025 Desi Journeys | All Rights Reserved</p>
+    <p>
+        <a href="#">Privacy Policy</a> | 
+        <a href="#">Terms of Service</a>
+    </p>
+</footer>
+</body>
+</html>

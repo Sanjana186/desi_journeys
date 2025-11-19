@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerala</title>
+    <link rel="stylesheet" href="style.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Rouge+Script&display=swap');
+.grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+        .grid-item {
+            background-color: #f0f0f0;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .grid-item img {
+            width: 100%;
+            height: 300px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        /* * {
+            box-sizing: border-box;
+            background-color: antiquewhite;
+    } */
+    .grid-item img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+h2, p, ul {
+    max-width: 900px;
+    margin: 20px auto;
+    line-height: 1.6;
+}
+body{
+    background-color: antiquewhite;
+}
+ header {
+            background-color: #8B3A23
+;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-family: 'Rouge Script', cursive;
+            font-size: 2.2rem;
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background-color: #a2614f;
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            color: white;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 20px;
+            color:#a2614f;
+        }
+        footer {
+    background-color: #8B4513; /* Saddle Brown */
+    color: antiquewhite;
+    text-align: center;
+    padding: 15px 10px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #FF7F50; /* Coral */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+<body>
+    <header>
+        <h1>Desi Journeys</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="tips.html">Travel Tips</a>
+            <a href="contact.html">Contact</a>
+            <button id="themeToggle">🌙</button>
+        </nav>
+    </header>
+    <div class="container">
+    <h1>Welcome to Kerala</h1>
+        <div class="grid-container">
+            <div class="grid-item">
+                <a href="kerala1.jpeg" target="_blank">
+                <img src="kerala1.jpeg" alt="Kerala Image 1">
+                </a>
+            </div>
+
+            <div class="grid-item">
+                <a href="kerala2.jpeg" target="_blank">
+                <img src="kerala2.jpeg" alt="Kerala Image 2">
+                </a>
+            </div>
+            <div class="grid-item">
+                <a href="kerala3.jpeg" target="_blank">
+                <img src="kerala3.jpeg" alt="Kerala Image 3">
+                </a>
+            </div>
+            <div class="grid-item">
+                <a href="kerala4.jpeg" target="_blank">
+                <img src="kerala4.jpeg" alt="Kerala Image 4">
+                </a>
+            </div>
+            <div class="grid-item">
+                <a href="kerala5.jpeg" target="_blank">
+                <img src="kerala5.jpeg" alt="Kerala Image 5">
+                </a>
+            </div>
+            <div class="grid-item">
+                <a href="kerala6.jpeg" target="_blank">
+                <img src="kerala6.jpeg" alt="Kerala Image 6">
+                </a>
+            </div>
+        </div>
+    </div>
+    <h2>About Kerala</h2>    
+    <p>Kerala, located in the southwestern part of India, stretches over 38,863 square kilometres and has Malayalam as its official language. Known as “God’s Own Country,” Kerala is celebrated for its serene backwaters, lush green landscapes, and palm-fringed beaches. Popular destinations include the tranquil houseboats of Alleppey, the hill stations of Munnar, and the wildlife sanctuaries of Thekkady. The state is also rich in traditions, with classical art forms like Kathakali and a diverse culinary heritage featuring fresh seafood and coconut-based dishes.
+</p>
+    <h2>Top Attractions in Kerala</h2>
+    <ul>
+        <li>Backwaters of Alleppey: A network of lagoons and lakes, perfect for houseboat cruises.</li>
+        <li>Munnar: A picturesque hill station known for its tea
+    plantations, rolling hills, and pleasant climate.</li>
+        <li>Wayanad: A district with lush forests, wildlife sanctuaries, and waterfalls, ideal for nature lovers.</li>
+        <li>Kochi: A vibrant city with a mix of colonial architecture, modern cafes, and the famous Chinese fishing nets.</li>
+        <li>Thekkady: Home to Periyar National Park, known for its rich biodiversity and spice plantations.</li>
+        <li>Kumarakom: A serene backwater destination with bird sanctuaries and houseboat experiences.</li>
+    </ul>
+    <p>
+        <a href="https://www.google.com/maps/place/Kerala" target="_blank">
+            View on Google Maps
+        </a>
+    <footer>
+    <p>&copy; 2025 Desi Journeys | All Rights Reserved</p>
+    <p>
+        <a href="#">Privacy Policy</a> | 
+        <a href="#">Terms of Service</a>
+    </p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Node modules (will be created when backend is added)
+node_modules/
+
+# Environment file for secrets (future)
+.env
+
+# OS junk files
+.DS_Store
+
+# Build or cache folders (if created later)
+dist/

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rouge+Script&display=swap');
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fdf8f3;
+            color: #333;
+        }
+
+        header {
+            background-color: #8B3A23
+;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-family: 'Rouge Script', cursive;
+            font-size: 2.2rem;
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background-color: #a2614f;
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            color: white;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 20px;
+            color:#a2614f;
+        }
+
+        .dest-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin: 10px 0;
+            color: #ff8c42;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        /* Optional banner styling */
+        .banner {
+            background: url('hawamahal.jpeg') center/cover no-repeat;
+            height: 400px;
+        }
+        
+footer {
+    background-color: #8B4513; /* Saddle Brown */
+    color: antiquewhite;
+    text-align: center;
+    padding: 15px 10px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #FF7F50; /* Coral */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Desi Journeys</h1>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="tips.html">Travel Tips</a>
+            <a href="contact.html">Contact</a>
+            <button id="themeToggle">🌙</button>
+        </nav>
+    </header>
+
+    <section class="banner"></section>
+
+    <h2>Top Destinations</h2>
+    <div class="dest-grid">
+        <a href="bangalore.html" class="card">
+            <img src="bangalore.jpeg" alt="Bangalore">
+            <h3>Bangalore</h3>
+        </a>
+        <a href="hyderabad.html" class="card">
+            <img src="hyderabad.jpeg" alt="Hyderabad">
+            <h3>Hyderabad</h3>
+        </a>
+        <a href="kerala.html" class="card">
+            <img src="kerala.jpeg" alt="Kerala">
+            <h3>Kerala</h3>
+        </a>
+        <a href="rajhasthan.html" class="card">
+            <img src="rajasthan.jpeg" alt="Rajasthan">
+            <h3>Rajasthan</h3>
+        </a>
+        <a href="delhi.html" class="card">
+            <img src="delhi.jpeg" alt="Delhi">
+            <h3>Delhi</h3>
+        </a>
+        <a href="mumbai.html" class="card">
+            <img src="mumbai.jpeg" alt="Mumbai">
+            <h3>Mumbai</h3>
+        </a>
+    </div>
+    <footer>
+    <p>&copy; 2025 Desi Journeys | All Rights Reserved</p>
+    <p>
+        <a href="#">Privacy Policy</a> | 
+        <a href="#">Terms of Service</a>
+    </p>
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

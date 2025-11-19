@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Tips - Desi Journeys</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rouge+Script&family=Open+Sans:wght@400;600&display=swap');
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            margin: 0;
+            background-color: antiquewhite;
+            color: #3e2f28;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #8B3A23;
+            color: white;
+            padding: 15px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+
+        header h1 {
+            font-family: 'Rouge Script', cursive;
+            font-size: 2.5rem;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: background 0.3s ease;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background-color: #a2614f;
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            color: white;
+        }
+
+        .content {
+            max-width: 900px;
+            margin: 40px auto;
+            background-color: rgba(255, 250, 240, 0.9);
+            padding: 25px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #8B3A23;
+            font-size: 2rem;
+        }
+
+        h3 {
+            margin-top: 20px;
+            color: #a2614f;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        footer {
+            background-color: #5a2e1b;
+            color: antiquewhite;
+            text-align: center;
+            padding: 20px 10px;
+            margin-top: 30px;
+            font-size: 0.95rem;
+        }
+
+        footer a {
+            color: #ffdab9;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+         .feature-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .feature-card {
+            background: #fff8f0;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .feature-card:hover {
+            transform: scale(1.03);
+        }
+
+        .feature-card h3 {
+            margin: 10px 0;
+            color: #8B3A23;
+        }
+
+        .feature-card p {
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Desi Journeys</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="tips.html" class="active">Travel Tips</a>
+            <a href="contact.html">Contact</a>
+            <button id="themeToggle">🌙</button>
+        </nav>
+    </header>
+
+    <section class="content">
+        <h2>Travel Tips</h2>
+
+        <h3>Before You Travel</h3>
+        <ul>
+            <li>Research your destination’s culture and customs.</li>
+            <li>Check visa and travel requirements well in advance.</li>
+            <li>Make copies of important documents like passports and tickets.</li>
+            <li>Inform your bank about international transactions.</li>
+        </ul>
+
+        <h3>During Your Trip</h3>
+        <ul>
+            <li>Keep valuables safe and avoid showing them in public.</li>
+            <li>Stay hydrated and eat local but safe food.</li>
+            <li>Learn a few basic phrases in the local language.</li>
+            <li>Be aware of your surroundings at all times.</li>
+        </ul>
+
+        <h3>Money & Budgeting</h3>
+        <ul>
+            <li>Carry both cash and a travel-friendly debit/credit card.</li>
+            <li>Track your expenses daily to avoid overspending.</li>
+            <li>Look for free attractions and local markets.</li>
+        </ul>
+
+        <h3>Health & Safety</h3>
+        <ul>
+            <li>Pack a small first-aid kit.</li>
+            <li>Get travel insurance before leaving.</li>
+            <li>Be aware of any required vaccinations.</li>
+        </ul>
+        <h2 style="margin-top:30px;">Featured Travel Tips</h2>
+        <div id="featureCards" class="feature-cards"></div>
+    </section>
+
+
+    <footer>
+        <p>&copy; 2025 Desi Journeys | All Rights Reserved</p>
+        <p>
+            <a href="#">Privacy Policy</a> | 
+            <a href="#">Terms of Service</a>
+        </p>
+    </footer>
+
+    <script src="scripttips.js" defer></script>
+</body>
+</html>
