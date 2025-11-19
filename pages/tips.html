@@ -3,21 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - Travel Explorer</title>
+    <title>Travel Tips - Desi Journeys</title>
     <link rel="stylesheet" href="style.css">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Rouge+Script&family=Open+Sans:wght@400;600&display=swap');
 
-        /* Make page fill the screen so footer stays at bottom */
-        html, body {
-            height: 100%;
-            margin: 0;
-        }
-
         body {
-            display: flex;
-            flex-direction: column;
             font-family: 'Open Sans', sans-serif;
+            margin: 0;
             background-color: antiquewhite;
             color: #3e2f28;
             line-height: 1.6;
@@ -68,17 +61,9 @@
             color: white;
         }
 
-        /* Main content takes available space so footer stays at bottom */
-        main {
-            flex: 1;
-            display: flex;
-            justify-content: center;
-            align-items: flex-start;
-            padding: 40px 20px;
-        }
-
         .content {
             max-width: 900px;
+            margin: 40px auto;
             background-color: rgba(255, 250, 240, 0.9);
             padding: 25px 30px;
             border-radius: 10px;
@@ -97,9 +82,8 @@
             color: #a2614f;
         }
 
-        p {
-            margin-bottom: 15px;
-            text-align: justify;
+        ul {
+            margin-left: 20px;
         }
 
         footer {
@@ -107,6 +91,7 @@
             color: antiquewhite;
             text-align: center;
             padding: 20px 10px;
+            margin-top: 30px;
             font-size: 0.95rem;
         }
 
@@ -119,48 +104,84 @@
         footer a:hover {
             text-decoration: underline;
         }
-        
+         .feature-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .feature-card {
+            background: #fff8f0;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .feature-card:hover {
+            transform: scale(1.03);
+        }
+
+        .feature-card h3 {
+            margin: 10px 0;
+            color: #8B3A23;
+        }
+
+        .feature-card p {
+            color: #555;
+        }
     </style>
 </head>
 <body>
     <header>
         <h1>Desi Journeys</h1>
         <nav>
-            <a href="index.html">Home</a>
-            <a href="about.html" class="active">About</a>
-            <a href="tips.html">Travel Tips</a>
+            <a href="../index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="tips.html" class="active">Travel Tips</a>
             <a href="contact.html">Contact</a>
             <button id="themeToggle">🌙</button>
         </nav>
     </header>
 
-    <main>
-        <section class="content">
-            <h2>About Us</h2>
-            <h3>About Desi Journeys</h3>
-            <p>
-                At Desi Journeys, we believe that travel is not just about visiting places — it’s about feeling the rhythm of the land, tasting its flavors, hearing its stories, and carrying a part of it back with you.
-            </p>
-            <p>
-                India is not just a country — it’s a million journeys woven together. From the snow-laden valleys of Kashmir to the golden sands of Rajasthan, from the bustling streets of Delhi to the serene backwaters of Kerala, every corner has a tale waiting to be told.
-            </p>
+    <section class="content">
+        <h2>Travel Tips</h2>
 
-            <h3>Our Vision</h3>
-            <p>To make India’s beauty and diversity accessible to everyone — whether you’re a first-time traveler or a seasoned explorer — while promoting authentic, responsible, and unforgettable travel experiences.</p>
+        <h3>Before You Travel</h3>
+        <ul>
+            <li>Research your destination’s culture and customs.</li>
+            <li>Check visa and travel requirements well in advance.</li>
+            <li>Make copies of important documents like passports and tickets.</li>
+            <li>Inform your bank about international transactions.</li>
+        </ul>
 
-            <h3>What We Do</h3>
-            <p>Curated Destination Guides – Explore the best spots, hidden treasures, and cultural highlights.</p>
-            <p>Travel Stories & Tips – Real insights from travelers, for travelers.</p>
-            <p>Festivals & Culture – Discover India’s vibrant traditions, arts, and celebrations.</p>
-            <p>Food Trails – Experience India through its diverse cuisine.</p>
+        <h3>During Your Trip</h3>
+        <ul>
+            <li>Keep valuables safe and avoid showing them in public.</li>
+            <li>Stay hydrated and eat local but safe food.</li>
+            <li>Learn a few basic phrases in the local language.</li>
+            <li>Be aware of your surroundings at all times.</li>
+        </ul>
 
-            <h3>Why Choose Desi Journeys?</h3>
-            <p>Because we travel like locals. We don’t just show you the famous landmarks — we take you into the heart of India, where chai is served in clay cups, where sunsets are best seen from a village rooftop, and where the most memorable moments aren’t always on a tourist map.</p>
+        <h3>Money & Budgeting</h3>
+        <ul>
+            <li>Carry both cash and a travel-friendly debit/credit card.</li>
+            <li>Track your expenses daily to avoid overspending.</li>
+            <li>Look for free attractions and local markets.</li>
+        </ul>
 
-            <h3>Join Us on the Road</h3>
-            <p>Whether you dream of a Himalayan trek, a desert safari, a heritage walk, or simply sipping coconut water by the beach, Desi Journeys is your travel companion. Let’s discover Incredible India — one journey at a time.</p>
-        </section>
-    </main>
+        <h3>Health & Safety</h3>
+        <ul>
+            <li>Pack a small first-aid kit.</li>
+            <li>Get travel insurance before leaving.</li>
+            <li>Be aware of any required vaccinations.</li>
+        </ul>
+        <h2 style="margin-top:30px;">Featured Travel Tips</h2>
+        <div id="featureCards" class="feature-cards"></div>
+    </section>
+
 
     <footer>
         <p>&copy; 2025 Desi Journeys | All Rights Reserved</p>
@@ -170,6 +191,6 @@
         </p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="scripttips.js" defer></script>
 </body>
 </html>

@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact - Desi Journeys</title>
-    <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="../assets/styles/style.css">
+
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Rouge+Script&display=swap');
 
@@ -130,12 +131,13 @@
     <header>
         <h1>Desi Journeys</h1>
         <nav>
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="tips.html">Travel Tips</a>
-            <a href="contact.html" class="active">Contact</a>
-            <button id="themeToggle">🌙</button>
-        </nav>
+    <a href="../index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="tips.html">Travel Tips</a>
+    <a href="contact.html" class="active">Contact</a>
+    <button id="themeToggle">🌙</button>
+</nav>
+
     </header>
 
     <section class="content">
@@ -143,6 +145,7 @@
         <form id="contactForm">
             <input type="text" id="name" placeholder="Your Name" required>
             <input type="email" id="email" placeholder="Your Email" required>
+             <input type="text" id="city" placeholder="Your City" required>
             <textarea id="message" placeholder="Your Message" required></textarea>
             <button type="submit">Send Message</button>
         </form>
@@ -157,6 +160,6 @@
         </p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="../scripts/script.js"></script>
 </body>
 </html>

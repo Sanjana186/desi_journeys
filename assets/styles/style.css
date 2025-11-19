@@ -30,7 +30,7 @@ nav a.active {
 .banner {
     text-align: center;
     padding: 40px;
-    background: url('bgimage.jpg') no-repeat center/cover;
+    background: url('./assets/images/hawamahal.jpeg') no-repeat center/cover;
     color: white;
     height:400px;
 }

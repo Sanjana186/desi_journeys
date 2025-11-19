@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyderabad</title>
+    <link rel="stylesheet" href="style.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Rouge+Script&display=swap');
+.grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+        .grid-item {
+            background-color: #f0f0f0;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .grid-item img {
+            width: 100%;
+            height: 300px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        /* * {
+            box-sizing: border-box;
+            background-color: antiquewhite;
+    } */
+    .grid-item img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+h2, p, ul {
+    max-width: 900px;
+    margin: 20px auto;
+    line-height: 1.6;
+}
+body{
+    background-color: antiquewhite;
+}
+ header {
+            background-color: #8B3A23
+;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-family: 'Rouge Script', cursive;
+            font-size: 2.2rem;
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background-color: #a2614f;
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            color: white;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 20px;
+            color:#a2614f;
+        }
+        footer {
+    background-color: #8B4513; /* Saddle Brown */
+    color: antiquewhite;
+    text-align: center;
+    padding: 15px 10px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #FF7F50; /* Coral */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+<body>
+    <header>
+        <h1>Desi Journeys</h1>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="tips.html">Travel Tips</a>
+            <a href="contact.html">Contact</a>
+            <button id="themeToggle">🌙</button>
+        </nav>
+    </header>
+    <div class="container">
+    <h1>Welcome to Hyderabad</h1>
+    <div class="grid-container">
+        <div class="grid-item">
+            <a href="../assets/images/hyderabad1.jpeg" target="_blank">
+            <img src="../assets/images/hyderabad1.jpeg"alt="Hyderabad Image 1">
+            </a>
+            
+        </div>
+        <div class="grid-item">
+            <a href="../assets/images/hyderabad2.jpeg"target="_blank">
+            <img src="../assets/images/hyderabad2.jpeg" alt="Hyderabad Image 2">
+            </a>
+        </div>
+        <div class="grid-item">
+            <a href="../assets/images/hyderabad3.jpeg" target="_blank">
+            <img src="../assets/images/hyderabad3.jpeg" alt="Hyderabad Image 3">
+            </a>
+        </div>
+         <div class="grid-item">
+            <a href="../assets/images/hyderabad4.jpeg" target="_blank">
+            <img src="../assets/images/hyderabad4.jpeg" alt="Hyderabad Image 4">
+            </a>
+        </div>
+         <div class="grid-item">
+            <a href="../assets/images/hyderabad5.jpeg"target="_blank">
+            <img src="../assets/images/hyderabad5.jpeg" alt="Hyderabad Image 5">
+            </a>
+        </div>
+         <div class="grid-item">
+            <a href="../assets/images/hyderabad6.jpeg" target="_blank">
+            <img src="../assets/images/hyderabad6.jpeg" alt="Hyderabad Image 6">
+            </a>
+        </div>
+    </div>
+    <h2>About Hyderabad</h2>
+    <p>Hyderabad, the capital of Telangana, is a vibrant blend of history and modernity spread over an area of about 650 square kilometres. The official language is Telugu, though Urdu is also widely spoken, reflecting the city’s rich cultural heritage. Known for its iconic Charminar, bustling bazaars, and the world-famous Hyderabadi biryani, the city offers a unique mix of Mughal and Persian influences alongside cutting-edge technology hubs. Visitors can explore the magnificent Golconda Fort, stroll around the historic Chowmahalla Palace, or enjoy the cinematic experience of Ramoji Film City.</p>
+    <h2>Top Attractions in Hyderabad</h2>
+    <ul>
+        <li>Charminar: The iconic symbol of Hyderabad, this 16th-century mosque is a must-visit for its stunning architecture and vibrant surrounding markets.</li>
+        <li>Golconda Fort: A majestic fortress with a rich history, offering panoramic views of the city from its ramparts.</li>
+        <li>Hussain Sagar Lake: A large artificial lake famous for the giant Buddha statue in the middle and a popular spot for boating.</li>
+        <li>Ramoji Film City: One of the largest film cities in the world, offering guided tours and entertainment options.</li>
+        <li>Birla Mandir: A beautiful temple made of white marble, dedicated to Lord Venkateswara, located on a hilltop with stunning views.</li>
+        <li>Salar Jung Museum: An art museum located at Dar-ul-Shifa, on the southern bank of the Musi River.  It is one of the notable National Museums of India </li>
+    </ul>
+    <p>
+     <a href="https://www.google.com/maps/place/Hyderabad" target="_blank">
+        View on Google Maps
+    </a>
+</p>
+    <footer>
+    <p>&copy; 2025 Desi Journeys | All Rights Reserved</p>
+    <p>
+        <a href="#">Privacy Policy</a> | 
+        <a href="#">Terms of Service</a>
+    </p>
+</footer>
+</body>
+</html>
